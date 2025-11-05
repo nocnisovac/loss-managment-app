@@ -1,0 +1,62 @@
+[
+  {
+    "id": "S1",
+    "stepTitle": "Cancel Subscriptions",
+    "category": "Subscriptions",
+    "status": "Pending",
+    "isCompleted": false,
+    "requiredInputs": [
+      { "fieldId": "usernames", "label": "Username(s)", "type": "text", "required": true },
+      { "fieldId": "passwords", "label": "Password(s)", "type": "text", "required": true }
+    ]
+  },
+  {
+    "id": "S2",
+    "stepTitle": "Locate and List Known Assets",
+    "category": "Financial",
+    "status": "Pending",
+    "isCompleted": false,
+    "requiredInputs": [
+      { "fieldId": "old-address", "label": "Old Forwarding Address", "type": "text", "required": true },
+      { "fieldId": "asset-list", "label": "List of Known Assets (e.g., bank, stock)", "type": "textarea", "required": true }
+    ]
+  },
+  {
+    "id": "S3",
+    "stepTitle": "Notify Post Office",
+    "category": "Admin",
+    "status": "In Progress",
+    "isCompleted": false,
+    "requiredInputs": [
+      { "fieldId": "old-address", "label": "Old Forwarding Address", "type": "text", "required": true },
+      { "fieldId": "new-address", "label": "New Forwarding Address (if applicable)", "type": "text", "required": false },
+      { "fieldId": "start-date", "label": "Effective Start Date", "type": "date", "required": true }
+    ]
+  },
+  {
+    "id": "S4",
+    "stepTitle": "Contact Home Insurance Provider",
+    "category": "Insurance",
+    "status": "Pending",
+    "isCompleted": false,
+    "requiredInputs": [
+      { "fieldId": "old-address", "label": "Old Forwarding Address", "type": "text", "required": true },
+      { "fieldId": "policy-number", "label": "Policy Number", "type": "text", "required": true },
+      { "fieldId": "agent-name", "label": "Agent Contact Name", "type": "text", "required": false }
+    ]
+  },
+  {
+    "id": "S6",
+    "stepTitle": "Contact Health Insurance Provider",
+    "category": "Insurance",
+    "status": "Pending",
+    "isCompleted": false,
+    "requiredInputs": [
+      { "fieldId": "hospital-name", "label": "Primary Hospital/Clinic Name", "type": "text", "required": true },
+      { "fieldId": "old-address", "label": "Old Forwarding Address", "type": "text", "required": true },
+      { "fieldId": "policy-number", "label": "Policy Number", "type": "text", "required": true },
+      { "fieldId": "agent-name", "label": "Agent Contact Name", "type": "text", "required": false }
+    ]
+  },
+  { "id": "S6", "stepTitle": "Collect Medical Records", "category": "Medical", "status": "Pending", "isCompleted": false, "requiredInputs": [{ "fieldId": "hospital-name", "label": "Primary Hospital/Clinic Name", "type": "text", "required": true }] }
+]
